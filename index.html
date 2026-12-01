@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Morea Boutique · Moda femenina y complementos</title>
+<meta name="description" content="Morea Boutique: moda femenina, complementos y cestas personalizadas. Envíos a toda España.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --black:#0d0d0d;--ink:#1c1c1c;--white:#fff;--cream:#f7f3ef;--sand:#ece4dc;
+  --pink:#e7a1b5;--pink-d:#d9849c;--grey:#8a8580;--line:#e6dfd8;
+  --serif:'Cormorant Garamond',Georgia,serif;--sans:'Montserrat',system-ui,sans-serif;--script:'Allura',cursive;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:var(--white);font-weight:400;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+img,svg{display:block}
+
+/* Barra superior */
+.topbar{background:var(--black);color:#fff;font-size:11px;letter-spacing:.18em;text-transform:uppercase;overflow:hidden;white-space:nowrap}
+.marquee{display:inline-flex;gap:60px;padding:10px 0;animation:mq 28s linear infinite}
+.marquee span b{color:var(--pink);font-weight:500}
+@keyframes mq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* Cabecera */
+header{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{max-width:1240px;margin:auto;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:14px 24px}
+.nav-links{display:flex;gap:28px;font-size:12px;letter-spacing:.16em;text-transform:uppercase}
+.nav-links a{position:relative;padding:4px 0}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:1px;background:var(--ink);transition:.3s}
+.nav-links a:hover::after{width:100%}
+.logo{text-align:center;line-height:.8}
+.logo .s{font-family:var(--script);font-size:46px;display:block}
+.logo .b{font-family:var(--serif);font-size:10px;letter-spacing:.6em;padding-left:.6em}
+.nav-actions{display:flex;justify-content:flex-end;gap:18px;align-items:center}
+.icon-btn{position:relative;width:38px;height:38px;display:grid;place-items:center;border-radius:50%;transition:.2s}
+.icon-btn:hover{background:var(--cream)}
+.badge{position:absolute;top:2px;right:0;min-width:18px;height:18px;padding:0 5px;border-radius:9px;background:var(--pink);color:#fff;font-size:10px;font-weight:600;display:grid;place-items:center;transform:scale(0);transition:.25s}
+.badge.on{transform:scale(1)}
+.menu-btn{display:none}
+
+/* Hero */
+.hero{position:relative;background:var(--black);color:#fff;overflow:hidden}
+.hero-in{max-width:1240px;margin:auto;display:grid;grid-template-columns:1.1fr .9fr;min-height:78vh;align-items:center;padding:60px 24px;gap:40px}
+.eyebrow{font-size:11px;letter-spacing:.35em;text-transform:uppercase;color:var(--pink)}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(44px,6vw,84px);line-height:1;margin:22px 0}
+.hero h1 em{font-family:var(--script);font-style:normal;font-size:1.25em;color:var(--pink);font-weight:400}
+.hero p{font-size:15px;line-height:1.8;color:#cfc9c3;max-width:440px;font-weight:300}
+.btns{display:flex;gap:14px;margin-top:36px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 32px;font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:500;transition:.3s;border:1px solid transparent}
+.btn-pink{background:var(--pink);color:var(--black)}
+.btn-pink:hover{background:#fff}
+.btn-line{border-color:#fff;color:#fff}
+.btn-line:hover{background:#fff;color:var(--black)}
+.btn-dark{background:var(--black);color:#fff}
+.btn-dark:hover{background:var(--pink);color:var(--black)}
+.hero-art{position:relative;height:560px}
+.arch{position:absolute;border-radius:300px 300px 0 0;overflow:hidden}
+.arch.a1{inset:0 18% 0 8%;background:linear-gradient(160deg,#2a2622,#141210)}
+.arch.a2{width:42%;height:52%;right:0;bottom:-6%;background:var(--pink);border-radius:200px 200px 0 0;opacity:.95}
+.arch svg{position:absolute;inset:0;margin:auto;width:70%;height:80%}
+.hero-seal{position:absolute;left:0;top:8%;width:120px;height:120px;border-radius:50%;background:#fff;color:var(--black);display:grid;place-items:center;text-align:center;animation:spin 18s linear infinite}
+.hero-seal span{font-family:var(--script);font-size:30px;line-height:.9;animation:spin 18s linear infinite reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* Secciones */
+section{padding:100px 24px}
+.wrap{max-width:1240px;margin:auto}
+.head{text-align:center;margin-bottom:56px}
+.head h2{font-family:var(--serif);font-weight:400;font-size:clamp(34px,4vw,52px);margin-top:12px}
+.head h2 em{font-family:var(--script);font-style:normal;font-size:1.3em;color:var(--pink-d)}
+.head .eyebrow{color:var(--grey)}
+
+/* Categorías */
+.cats{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.cat{position:relative;aspect-ratio:3/4;overflow:hidden;cursor:pointer;background:var(--cream)}
+.cat .bg{position:absolute;inset:0;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.cat:hover .bg{transform:scale(1.06)}
+.cat .bg svg{position:absolute;inset:0;margin:auto;width:62%;height:62%}
+.cat .lbl{position:absolute;left:0;right:0;bottom:0;padding:28px;background:linear-gradient(transparent,rgba(0,0,0,.55));color:#fff}
+.cat .lbl h3{font-family:var(--serif);font-weight:400;font-size:32px}
+.cat .lbl span{font-size:11px;letter-spacing:.2em;text-transform:uppercase}
+
+/* Black Friday */
+.bf{background:var(--black);color:#fff;padding:0}
+.bf-in{max-width:1240px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:30px;padding:46px 24px;flex-wrap:wrap}
+.bf h3{font-family:var(--serif);font-weight:400;font-size:clamp(30px,4vw,48px)}
+.bf h3 b{color:var(--pink);font-weight:600}
+.bf p{color:#bdb6af;font-size:14px;margin-top:6px}
+.count{display:flex;gap:12px}
+.count div{min-width:70px;text-align:center;border:1px solid #333;padding:12px 8px}
+.count b{display:block;font-family:var(--serif);font-size:32px;font-weight:500}
+.count small{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#999}
+
+/* Productos */
+.filters{display:flex;justify-content:center;gap:10px;margin-bottom:46px;flex-wrap:wrap}
+.chip{padding:10px 22px;border:1px solid var(--line);font-size:11px;letter-spacing:.18em;text-transform:uppercase;transition:.2s}
+.chip.on,.chip:hover{background:var(--black);color:#fff;border-color:var(--black)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:34px 22px}
+.card{position:relative}
+.ph{position:relative;aspect-ratio:3/4;overflow:hidden;background:var(--cream)}
+.ph .bg{position:absolute;inset:0;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.card:hover .ph .bg{transform:scale(1.05)}
+.ph svg{position:absolute;inset:0;margin:auto;width:58%;height:66%}
+.tag{position:absolute;top:14px;left:14px;padding:6px 10px;font-size:10px;letter-spacing:.15em;text-transform:uppercase;font-weight:600;background:var(--pink);color:var(--black);z-index:2}
+.tag.new{background:var(--black);color:#fff}
+.fav{position:absolute;top:10px;right:10px;width:36px;height:36px;border-radius:50%;background:#fff;display:grid;place-items:center;z-index:2;transition:.2s}
+.fav.on svg{fill:var(--pink-d);stroke:var(--pink-d)}
+.quick{position:absolute;left:12px;right:12px;bottom:12px;background:#fff;padding:12px;transform:translateY(130%);transition:.35s cubic-bezier(.2,.7,.2,1);z-index:2}
+.card:hover .quick,.card.open .quick{transform:none}
+.sizes{display:flex;gap:6px;justify-content:center;margin-bottom:10px;flex-wrap:wrap}
+.sz{min-width:34px;height:30px;padding:0 6px;border:1px solid var(--line);font-size:11px;transition:.15s}
+.sz.on{background:var(--black);color:#fff;border-color:var(--black)}
+.add{width:100%;padding:11px;background:var(--black);color:#fff;font-size:10px;letter-spacing:.22em;text-transform:uppercase;transition:.2s}
+.add:hover{background:var(--pink);color:var(--black)}
+.info{padding-top:14px}
+.info h4{font-family:var(--serif);font-size:20px;font-weight:500}
+.info .cat-n{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--grey);margin-top:2px}
+.price{margin-top:8px;font-size:14px;font-weight:500}
+.price s{color:var(--grey);font-weight:400;margin-right:8px;font-size:13px}
+.price .sale{color:var(--pink-d)}
+
+/* Cestas */
+.baskets{background:var(--cream)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.basket-art{position:relative;aspect-ratio:1;background:var(--sand);border-radius:50%;display:grid;place-items:center}
+.basket-art svg{width:62%}
+.basket-art .note{position:absolute;bottom:8%;right:-2%;background:var(--black);color:#fff;padding:18px 22px;max-width:220px;font-size:12px;line-height:1.6}
+.basket-art .note b{color:var(--pink);display:block;font-size:11px;letter-spacing:.2em;text-transform:uppercase;margin-bottom:4px}
+.split h2{font-family:var(--serif);font-weight:400;font-size:clamp(36px,4vw,54px);line-height:1.05;margin:14px 0 20px}
+.split h2 em{font-family:var(--script);font-style:normal;color:var(--pink-d);font-size:1.3em}
+.split p{line-height:1.85;color:#5d5751;font-weight:300}
+.form{display:grid;gap:12px;margin-top:30px}
+.form input,.form select,.form textarea{width:100%;padding:15px 16px;border:1px solid var(--line);background:#fff;font-family:inherit;font-size:13px;outline:none;transition:.2s}
+.form input:focus,.form select:focus,.form textarea:focus{border-color:var(--black)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+
+/* Tienda física */
+.store{background:var(--black);color:#fff;text-align:center;position:relative;overflow:hidden}
+.store h2{font-family:var(--serif);font-weight:400;font-size:clamp(38px,5vw,66px);line-height:1.05;margin:18px auto;max-width:800px}
+.store h2 em{font-family:var(--script);font-style:normal;color:var(--pink);font-size:1.3em}
+.store p{color:#bdb6af;max-width:560px;margin:0 auto;line-height:1.8;font-weight:300}
+.store .ring{position:absolute;border:1px solid #2a2a2a;border-radius:50%}
+
+/* Ventajas */
+.perks{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;text-align:center;padding:70px 24px;border-bottom:1px solid var(--line);max-width:1240px;margin:auto}
+.perk svg{margin:0 auto 14px}
+.perk h5{font-size:11px;letter-spacing:.2em;text-transform:uppercase;font-weight:600}
+.perk p{font-size:13px;color:var(--grey);margin-top:6px}
+
+/* Instagram */
+.ig-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}
+.ig{aspect-ratio:1;position:relative;overflow:hidden}
+.ig::after{content:"@moreaboutique_";position:absolute;inset:0;display:grid;place-items:center;background:rgba(13,13,13,.6);color:#fff;font-size:11px;letter-spacing:.1em;opacity:0;transition:.3s}
+.ig:hover::after{opacity:1}
+.ig svg{position:absolute;inset:0;margin:auto;width:46%;height:46%}
+
+/* Footer */
+footer{background:var(--black);color:#cfc9c3;padding:80px 24px 30px}
+.foot{max-width:1240px;margin:auto;display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:40px}
+footer .logo{text-align:left;color:#fff}
+footer h6{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#fff;margin-bottom:18px;font-weight:600}
+footer li{list-style:none;font-size:13px;margin-bottom:10px;font-weight:300}
+footer li a:hover{color:var(--pink)}
+footer p{font-size:13px;line-height:1.8;font-weight:300}
+.news{display:flex;margin-top:14px;border-bottom:1px solid #444}
+.news input{flex:1;background:none;border:none;color:#fff;padding:12px 0;font-family:inherit;outline:none}
+.news button{color:var(--pink);font-size:11px;letter-spacing:.2em;text-transform:uppercase}
+.copy{max-width:1240px;margin:60px auto 0;padding-top:24px;border-top:1px solid #2a2a2a;display:flex;justify-content:space-between;font-size:11px;color:#777;flex-wrap:wrap;gap:10px}
+.pay{display:flex;gap:8px}
+.pay span{border:1px solid #333;padding:4px 8px;border-radius:3px;font-size:10px;letter-spacing:.1em}
+
+/* Carrito */
+.overlay{position:fixed;inset:0;background:rgba(0,0,0,.45);opacity:0;pointer-events:none;transition:.3s;z-index:60}
+.overlay.on{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;height:100%;width:min(420px,100%);background:#fff;z-index:70;transform:translateX(100%);transition:.45s cubic-bezier(.2,.7,.2,1);display:flex;flex-direction:column}
+.drawer.on{transform:none}
+.d-head{display:flex;justify-content:space-between;align-items:center;padding:24px;border-bottom:1px solid var(--line)}
+.d-head h3{font-family:var(--serif);font-weight:500;font-size:26px}
+.ship{padding:16px 24px;font-size:12px;background:var(--cream)}
+.bar{height:3px;background:var(--line);margin-top:10px}
+.bar i{display:block;height:100%;background:var(--pink-d);width:0;transition:.4s}
+.d-items{flex:1;overflow:auto;padding:10px 24px}
+.empty{text-align:center;padding:70px 10px;color:var(--grey)}
+.empty .s{font-family:var(--script);font-size:44px;color:var(--ink);display:block;margin-bottom:8px}
+.it{display:grid;grid-template-columns:76px 1fr auto;gap:14px;padding:16px 0;border-bottom:1px solid var(--line);align-items:center}
+.it .mini{aspect-ratio:3/4;position:relative;overflow:hidden}
+.it .mini svg{position:absolute;inset:0;margin:auto;width:62%;height:70%}
+.it h5{font-family:var(--serif);font-size:17px;font-weight:500}
+.it small{color:var(--grey);font-size:11px}
+.qty{display:flex;align-items:center;gap:10px;margin-top:8px;font-size:13px}
+.qty button{width:24px;height:24px;border:1px solid var(--line)}
+.rm{font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:var(--grey);text-decoration:underline;margin-top:6px}
+.d-foot{padding:24px;border-top:1px solid var(--line)}
+.tot{display:flex;justify-content:space-between;font-size:14px;margin-bottom:6px}
+.tot.big{font-family:var(--serif);font-size:24px;font-weight:600;margin:10px 0 18px}
+.d-foot .btn{width:100%;justify-content:center}
+
+/* Modal */
+.modal{position:fixed;inset:0;z-index:80;display:grid;place-items:center;padding:20px;opacity:0;pointer-events:none;transition:.3s}
+.modal.on{opacity:1;pointer-events:auto}
+.modal .box{background:#fff;max-width:440px;width:100%;padding:40px 34px;text-align:center;transform:translateY(20px);transition:.35s}
+.modal.on .box{transform:none}
+.modal .s{font-family:var(--script);font-size:56px;line-height:1}
+.modal p{color:#5d5751;line-height:1.7;margin:14px 0 24px;font-size:14px}
+.methods{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-bottom:22px}
+.methods span{border:1px solid var(--line);padding:12px 4px;font-size:11px;letter-spacing:.08em}
+
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,120px);background:var(--black);color:#fff;padding:14px 22px;font-size:13px;z-index:90;transition:.4s cubic-bezier(.2,.7,.2,1);display:flex;gap:10px;align-items:center}
+.toast.on{transform:translate(-50%,0)}
+.toast b{color:var(--pink)}
+
+.reveal{opacity:0;transform:translateY(30px);transition:1s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+
+/* Móvil */
+.mnav{position:fixed;inset:0;background:var(--black);color:#fff;z-index:75;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:26px;transform:translateY(-100%);transition:.5s cubic-bezier(.2,.7,.2,1)}
+.mnav.on{transform:none}
+.mnav a{font-family:var(--serif);font-size:36px}
+.mnav .x{position:absolute;top:22px;right:22px}
+@media(max-width:980px){
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .hero-in,.split{grid-template-columns:1fr}
+  .hero-art{height:380px}
+  .perks{grid-template-columns:repeat(2,1fr)}
+  .foot{grid-template-columns:1fr 1fr}
+  .ig-grid{grid-template-columns:repeat(3,1fr)}
+}
+@media(max-width:720px){
+  .nav-links{display:none}
+  .menu-btn{display:grid}
+  .nav{grid-template-columns:auto 1fr auto}
+  .logo .s{font-size:38px}
+  .cats{grid-template-columns:1fr}
+  .cat{aspect-ratio:16/10}
+  section{padding:70px 18px}
+  .quick{transform:none;left:8px;right:8px;bottom:8px;padding:8px;background:rgba(255,255,255,.92)}
+  .sz{min-width:28px;height:26px;font-size:10px}
+  .add{padding:9px;font-size:9px;letter-spacing:.14em}
+  .grid{gap:28px 14px}
+  .foot{grid-template-columns:1fr}
+  .row2{grid-template-columns:1fr}
+  .basket-art .note{right:0}
+  .count div{min-width:58px}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar"><div class="marquee" id="mq"></div></div>
+
+<header>
+  <nav class="nav">
+    <div class="nav-links">
+      <a href="#tienda">Tienda</a>
+      <a href="#cestas">Cestas</a>
+      <a href="#local">Nuestra tienda</a>
+    </div>
+    <button class="icon-btn menu-btn" onclick="toggleMenu(true)" aria-label="Menú">
+      <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 7h16M3 15h16"/></svg>
+    </button>
+    <a href="#" class="logo"><span class="s">morea</span><span class="b">BOUTIQUE</span></a>
+    <div class="nav-actions">
+      <a class="icon-btn" href="https://www.instagram.com/moreaboutique_/" target="_blank" rel="noopener" aria-label="Instagram">
+        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2.5" y="2.5" width="15" height="15" rx="4"/><circle cx="10" cy="10" r="3.5"/><circle cx="14.6" cy="5.4" r=".6" fill="currentColor"/></svg>
+      </a>
+      <button class="icon-btn" onclick="openCart()" aria-label="Carrito">
+        <svg width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 7h13l-1 11H5L4 7Z"/><path d="M7.5 7V5.5a3 3 0 0 1 6 0V7"/></svg>
+        <span class="badge" id="badge">0</span>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<div class="mnav" id="mnav">
+  <button class="x icon-btn" onclick="toggleMenu(false)" aria-label="Cerrar"><svg width="22" height="22" stroke="currentColor" stroke-width="1.5"><path d="M5 5l12 12M17 5 5 17"/></svg></button>
+  <a href="#tienda" onclick="toggleMenu(false)">Tienda</a>
+  <a href="#cestas" onclick="toggleMenu(false)">Cestas</a>
+  <a href="#local" onclick="toggleMenu(false)">Nuestra tienda</a>
+</div>
+
+<!-- HERO -->
+<section class="hero" style="padding:0">
+  <div class="hero-in">
+    <div>
+      <span class="eyebrow">Moda femenina · Complementos</span>
+      <h1>Una nueva forma de vestir, combinar y <em>sentirte tú</em></h1>
+      <p>Prendas elegidas una a una para que te sientas cómoda, guapa y tú misma. Compra online con envío a toda España.</p>
+      <div class="btns">
+        <a href="#tienda" class="btn btn-pink">Ver colección</a>
+        <a href="#cestas" class="btn btn-line">Cestas de Navidad</a>
+      </div>
+    </div>
+    <div class="hero-art">
+      <div class="arch a1">
+        <svg viewBox="0 0 200 300" fill="none" stroke="#e7a1b5" stroke-width="1.4">
+          <path d="M100 30c-8 0-14 6-14 14v8"/><path d="M86 52 60 70l-6 60 18 4 6-44"/><path d="M114 52l26 18 6 60-18 4-6-44"/>
+          <path d="M86 52c4 10 24 10 28 0"/><path d="M78 90v190h18l4-120 4 120h18V90"/><path d="M78 110h44"/>
+          <circle cx="100" cy="122" r="2" fill="#e7a1b5"/><circle cx="100" cy="140" r="2" fill="#e7a1b5"/>
+        </svg>
+      </div>
+      <div class="arch a2">
+        <svg viewBox="0 0 100 100" fill="none" stroke="#0d0d0d" stroke-width="1.6">
+          <path d="M30 40h40l-4 44H34z"/><path d="M40 40v-8a10 10 0 0 1 20 0v8"/>
+        </svg>
+      </div>
+      <div class="hero-seal"><span>new<br>in</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- BLACK FRIDAY -->
+<section class="bf">
+  <div class="bf-in">
+    <div>
+      <h3>Black Friday · <b>hasta un 70%</b></h3>
+      <p>Desde un 10% en artículos de la tienda. ¡No dejes pasar esta oportunidad!</p>
+    </div>
+    <div class="count" id="count"></div>
+    <a href="#tienda" class="btn btn-pink">Comprar ofertas</a>
+  </div>
+</section>
+
+<!-- CATEGORÍAS -->
+<section>
+  <div class="wrap">
+    <div class="head reveal"><span class="eyebrow">Descubre</span><h2>Elige tu <em>estilo</em></h2></div>
+    <div class="cats">
+      <div class="cat reveal" onclick="goFilter('ropa')"><div class="bg" style="background:#e9dfd6"><svg viewBox="0 0 100 130" fill="none" stroke="#0d0d0d" stroke-width="1.2"><path d="M40 8c0 8 20 8 20 0"/><path d="M40 8 28 14l-4 26 10 2 4-14v94h24V28l4 14 10-2-4-26-12-6"/><path d="M38 60h24"/></svg></div><div class="lbl"><span>Colección</span><h3>Ropa</h3></div></div>
+      <div class="cat reveal" onclick="goFilter('complementos')"><div class="bg" style="background:#f1d6de"><svg viewBox="0 0 100 100" fill="none" stroke="#0d0d0d" stroke-width="1.2"><path d="M22 38h56l-6 50H28z"/><path d="M36 38V28a14 14 0 0 1 28 0v10"/><path d="M22 52h56"/></svg></div><div class="lbl"><span>Detalles</span><h3>Complementos</h3></div></div>
+      <div class="cat reveal" onclick="goFilter('cestas')"><div class="bg" style="background:#1c1a18"><svg viewBox="0 0 100 100" fill="none" stroke="#e7a1b5" stroke-width="1.2"><path d="M16 46h68l-8 38H24z"/><path d="M28 46c0-24 44-24 44 0"/><path d="M20 58h60M22 70h56"/><path d="M50 30l4 6h-8z" fill="#e7a1b5"/></svg></div><div class="lbl"><span>Por encargo</span><h3>Cestas personalizadas</h3></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- TIENDA -->
+<section id="tienda" style="padding-top:20px">
+  <div class="wrap">
+    <div class="head reveal"><span class="eyebrow">Tienda online</span><h2>Lo más <em>deseado</em></h2></div>
+    <div class="filters" id="filters">
+      <button class="chip on" data-f="todo">Todo</button>
+      <button class="chip" data-f="ropa">Ropa</button>
+      <button class="chip" data-f="complementos">Complementos</button>
+      <button class="chip" data-f="cestas">Cestas</button>
+      <button class="chip" data-f="oferta">Ofertas</button>
+    </div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<!-- VENTAJAS -->
+<div class="perks">
+  <div class="perk"><svg width="34" height="34" fill="none" stroke="#d9849c" stroke-width="1.3"><path d="M3 9h18v14H3zM21 14h6l4 5v4H21"/><circle cx="9" cy="25" r="3"/><circle cx="26" cy="25" r="3"/></svg><h5>Envíos a toda España</h5><p>Tu pedido, directo a casa</p></div>
+  <div class="perk"><svg width="34" height="34" fill="none" stroke="#d9849c" stroke-width="1.3"><path d="M6 17a11 11 0 1 0 3-7.6"/><path d="M6 5v5h5"/></svg><h5>Cambios fáciles</h5><p>Si no te queda, lo cambiamos</p></div>
+  <div class="perk"><svg width="34" height="34" fill="none" stroke="#d9849c" stroke-width="1.3"><rect x="4" y="15" width="26" height="15" rx="2"/><path d="M10 15V10a7 7 0 0 1 14 0v5"/></svg><h5>Pago seguro</h5><p>Tarjeta y Bizum</p></div>
+  <div class="perk"><svg width="34" height="34" fill="none" stroke="#d9849c" stroke-width="1.3"><path d="M17 29S4 21 4 12a6.5 6.5 0 0 1 13-1 6.5 6.5 0 0 1 13 1c0 9-13 17-13 17Z"/></svg><h5>Atención cercana</h5><p>Te asesoramos con tu look</p></div>
+</div>
+
+<!-- CESTAS -->
+<section class="baskets" id="cestas">
+  <div class="wrap split">
+    <div class="basket-art reveal">
+      <svg viewBox="0 0 200 200" fill="none" stroke="#0d0d0d" stroke-width="1.6">
+        <path d="M30 92h140l-16 80H46z"/><path d="M56 92c0-56 88-56 88 0"/><path d="M36 116h128M41 140h118"/>
+        <path d="M78 92V70h22v22" stroke="#d9849c"/><path d="M104 92V60l18 6v26" stroke="#d9849c"/><circle cx="64" cy="82" r="10" stroke="#d9849c"/>
+        <path d="M100 40c-6-8-18-2-10 6l10 8 10-8c8-8-4-14-10-6z" fill="#e7a1b5" stroke="#e7a1b5"/>
+      </svg>
+      <div class="note"><b>Navidad</b>Quedan poquitos huecos en la agenda de diciembre</div>
+    </div>
+    <div class="reveal">
+      <span class="eyebrow" style="color:var(--grey)">Bajo encargo</span>
+      <h2>Cestas <em>personalizadas</em></h2>
+      <p>Hechas con mucho cariño y adaptadas a los gustos y al presupuesto de cada persona. El detalle perfecto para estas Navidades: cuéntanos para quién es y la preparamos a su medida.</p>
+      <form class="form" onsubmit="sendBasket(event)">
+        <div class="row2"><input required placeholder="Tu nombre" id="bName"><input required placeholder="¿Para quién es?" id="bFor"></div>
+        <div class="row2">
+          <select id="bBudget"><option>Presupuesto: 25 – 40 €</option><option>Presupuesto: 40 – 60 €</option><option>Presupuesto: 60 – 90 €</option><option>Presupuesto: más de 90 €</option></select>
+          <input type="date" id="bDate">
+        </div>
+        <textarea rows="3" placeholder="Sus gustos: colores, aromas, estilo..." id="bNotes"></textarea>
+        <button class="btn btn-dark" style="justify-content:center">Reservar mi cesta</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- TIENDA FÍSICA -->
+<section class="store" id="local">
+  <div class="ring" style="width:620px;height:620px;left:-240px;top:-200px"></div>
+  <div class="ring" style="width:420px;height:420px;right:-150px;bottom:-180px;border-color:#5a3440"></div>
+  <span class="eyebrow">Morea crece</span>
+  <h2>Muy pronto, nuestra <em>tienda física</em></h2>
+  <p>Un nuevo capítulo que empieza con muchísima ilusión. Pronto podrás venir a probarte tus prendas favoritas en persona. Mientras tanto, te lo seguimos enseñando todo desde Instagram.</p>
+  <div class="btns" style="justify-content:center"><a href="https://www.instagram.com/moreaboutique_/" target="_blank" rel="noopener" class="btn btn-line">Seguir el proceso</a></div>
+</section>
+
+<!-- INSTAGRAM -->
+<section style="padding-bottom:0">
+  <div class="head reveal"><span class="eyebrow">Síguenos</span><h2><em>@moreaboutique_</em></h2></div>
+  <div class="ig-grid" id="ig"></div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="foot">
+    <div>
+      <div class="logo"><span class="s">morea</span><span class="b">BOUTIQUE</span></div>
+      <p style="margin-top:22px;max-width:280px">Moda femenina, complementos y cestas personalizadas. Una nueva forma de vestir, combinar y sentirte tú.</p>
+    </div>
+    <div><h6>Tienda</h6><ul><li><a href="#tienda" onclick="goFilter('ropa')">Ropa</a></li><li><a href="#tienda" onclick="goFilter('complementos')">Complementos</a></li><li><a href="#cestas">Cestas</a></li><li><a href="#tienda" onclick="goFilter('oferta')">Ofertas</a></li></ul></div>
+    <div><h6>Ayuda</h6><ul><li><a href="#">Envíos</a></li><li><a href="#">Cambios y devoluciones</a></li><li><a href="#">Guía de tallas</a></li><li><a href="https://www.instagram.com/moreaboutique_/" target="_blank" rel="noopener">Contacto</a></li></ul></div>
+    <div><h6>Novedades</h6><p>Entérate antes que nadie de las nuevas colecciones.</p>
+      <form class="news" onsubmit="event.preventDefault();toast('¡Gracias! Ya estás <b>dentro</b> 💗');this.reset()"><input type="email" required placeholder="Tu email"><button>Unirme</button></form>
+    </div>
+  </div>
+  <div class="copy"><span>© 2026 Morea Boutique · Todos los derechos reservados</span><div class="pay"><span>VISA</span><span>MASTERCARD</span><span>BIZUM</span></div></div>
+</footer>
+
+<!-- CARRITO -->
+<div class="overlay" id="overlay" onclick="closeAll()"></div>
+<aside class="drawer" id="drawer">
+  <div class="d-head"><h3>Tu bolsa</h3><button class="icon-btn" onclick="closeAll()" aria-label="Cerrar"><svg width="20" height="20" stroke="currentColor" stroke-width="1.5"><path d="M4 4l12 12M16 4 4 16"/></svg></button></div>
+  <div class="ship" id="ship"></div>
+  <div class="d-items" id="items"></div>
+  <div class="d-foot" id="dfoot"></div>
+</aside>
+
+<div class="modal" id="modal" onclick="if(event.target===this)closeAll()">
+  <div class="box">
+    <span class="s">¡Casi tuyo!</span>
+    <p id="mtext"></p>
+    <div class="methods"><span>Tarjeta</span><span>Bizum</span><span>Apple Pay</span></div>
+    <button class="btn btn-dark" style="width:100%;justify-content:center" onclick="finish()">Finalizar compra</button>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+const ICONS={
+ vestido:'<path d="M40 8c0 6 20 6 20 0"/><path d="M40 8 34 12l2 26-14 82h56L64 38l2-26-6-4"/><path d="M36 38h28"/>',
+ blazer:'<path d="M38 8 24 14l-6 50 10 2 4-30v84h36V36l4 30 10-2-6-50-14-6"/><path d="M38 8l12 40 12-40"/><path d="M50 48v70"/><circle cx="46" cy="70" r="1.5"/><circle cx="46" cy="84" r="1.5"/>',
+ pantalon:'<path d="M30 10h40l6 110H56L50 50l-6 70H24z"/><path d="M30 22h40"/><path d="M50 10v10"/>',
+ jersey:'<path d="M38 10c2 6 22 6 24 0"/><path d="M38 10 20 18l-6 56 12 2 6-40v72h36V36l6 40 12-2-6-56-18-8"/><path d="M32 108h36M14 74l12 2M86 74l-12 2"/>',
+ falda:'<path d="M34 20h32l14 96H20z"/><path d="M34 30h32"/><path d="M42 30l-6 86M58 30l6 86M50 30v86"/>',
+ camisa:'<path d="M40 8 24 14l-8 40 10 3 6-22v85h36V35l6 22 10-3-8-40-16-6"/><path d="M40 8l10 12 10-12"/><path d="M50 20v100"/><circle cx="54" cy="40" r="1.4"/><circle cx="54" cy="56" r="1.4"/><circle cx="54" cy="72" r="1.4"/>',
+ bolso:'<path d="M18 50h64l-6 56H24z"/><path d="M34 50V38a16 16 0 0 1 32 0v12"/><path d="M18 64h64"/><rect x="44" y="60" width="12" height="8" rx="2"/>',
+ tacon:'<path d="M14 92h20l2-14c10 2 22 6 30 14h22c0-10-10-14-22-18L30 46c-6-4-14-2-16 6z"/><path d="M30 92l4 22h-4"/>',
+ pendientes:'<circle cx="34" cy="30" r="4"/><path d="M34 34v10"/><path d="M34 44c-10 10-10 30 0 40 10-10 10-30 0-40z"/><circle cx="66" cy="30" r="4"/><path d="M66 34v10"/><path d="M66 44c-10 10-10 30 0 40 10-10 10-30 0-40z"/>',
+ cesta:'<path d="M14 54h72l-8 50H22z"/><path d="M28 54c0-30 44-30 44 0"/><path d="M18 68h64M20 82h60"/><path d="M50 34c-4-5-12-1-6 4l6 5 6-5c6-5-2-9-6-4z"/>',
+ panuelo:'<path d="M20 20l60 0-60 60z"/><path d="M80 20 20 80"/><path d="M20 80l-6 20M20 80l10 18"/><path d="M34 34l6 6M48 26l6 6M28 50l6 6"/>'
+};
+const BGS=['#efe7df','#f3dce3','#e4dcd3','#f6efe8','#1c1a18','#ead6dc'];
+const P=[
+ {id:1,n:'Vestido midi satinado',c:'ropa',i:'vestido',p:39.9,o:27.9,t:'oferta',bg:3,s:['XS','S','M','L']},
+ {id:2,n:'Blazer oversize negra',c:'ropa',i:'blazer',p:49.9,o:null,t:'new',bg:0,s:['S','M','L','XL']},
+ {id:3,n:'Pantalón fluido camel',c:'ropa',i:'pantalon',p:32.9,o:22.9,t:'oferta',bg:2,s:['XS','S','M','L']},
+ {id:4,n:'Jersey punto cuello vuelto',c:'ropa',i:'jersey',p:29.9,o:null,t:'new',bg:1,s:['S','M','L']},
+ {id:5,n:'Falda plisada',c:'ropa',i:'falda',p:27.9,o:19.5,t:'oferta',bg:5,s:['XS','S','M','L']},
+ {id:6,n:'Camisa popelín blanca',c:'ropa',i:'camisa',p:25.9,o:null,t:null,bg:3,s:['S','M','L','XL']},
+ {id:7,n:'Bolso piel efecto croco',c:'complementos',i:'bolso',p:34.9,o:24.4,t:'oferta',bg:4,s:['Única']},
+ {id:8,n:'Salón de tacón',c:'complementos',i:'tacon',p:44.9,o:null,t:'new',bg:1,s:['36','37','38','39','40']},
+ {id:9,n:'Pendientes gota dorados',c:'complementos',i:'pendientes',p:14.9,o:null,t:null,bg:0,s:['Única']},
+ {id:10,n:'Pañuelo estampado',c:'complementos',i:'panuelo',p:12.9,o:8.9,t:'oferta',bg:2,s:['Única']},
+ {id:11,n:'Cesta Navidad «Mímate»',c:'cestas',i:'cesta',p:45,o:null,t:'new',bg:5,s:['Única']},
+ {id:12,n:'Cesta «Detalle bonito»',c:'cestas',i:'cesta',p:29,o:null,t:null,bg:3,s:['Única']}
+];
+const eur=n=>n.toFixed(2).replace('.',',')+' €';
+const ico=(k,bg)=>{const dark=BGS[bg]==='#1c1a18';return `<div class="bg" style="background:${BGS[bg]}"><svg viewBox="0 0 100 130" fill="none" stroke="${dark?'#e7a1b5':'#0d0d0d'}" stroke-width="1.2" stroke-linejoin="round">${ICONS[k]}</svg></div>`};
+
+let cart=[],favs=new Set(),filter='todo',sel={};
+
+function render(){
+ const list=P.filter(x=>filter==='todo'||x.c===filter||(filter==='oferta'&&x.o));
+ document.getElementById('grid').innerHTML=list.map(x=>`
+  <div class="card reveal in" id="c${x.id}">
+   <div class="ph">${ico(x.i,x.bg)}
+    ${x.t==='oferta'?`<span class="tag">-${Math.round(100-x.o/x.p*100)}%</span>`:x.t==='new'?'<span class="tag new">Nuevo</span>':''}
+    <button class="fav ${favs.has(x.id)?'on':''}" onclick="fav(${x.id},this)" aria-label="Favorito"><svg width="16" height="16" fill="none" stroke="#0d0d0d" stroke-width="1.4"><path d="M8 14S1.5 10 1.5 5.5a3.2 3.2 0 0 1 6.5-.6 3.2 3.2 0 0 1 6.5.6C14.5 10 8 14 8 14Z"/></svg></button>
+    <div class="quick">
+     <div class="sizes">${x.s.map((s,j)=>`<button class="sz ${(sel[x.id]||x.s[0])===s?'on':''}" onclick="pick(${x.id},'${s}',this)">${s}</button>`).join('')}</div>
+     <button class="add" onclick="add(${x.id})">Añadir a la bolsa</button>
+    </div>
+   </div>
+   <div class="info"><h4>${x.n}</h4><div class="cat-n">${x.c}</div>
+    <div class="price">${x.o?`<s>${eur(x.p)}</s><span class="sale">${eur(x.o)}</span>`:eur(x.p)}</div></div>
+  </div>`).join('');
+}
+function pick(id,s,el){sel[id]=s;el.parentNode.querySelectorAll('.sz').forEach(b=>b.classList.remove('on'));el.classList.add('on')}
+function fav(id,el){favs.has(id)?favs.delete(id):favs.add(id);el.classList.toggle('on');if(favs.has(id))toast('Guardado en <b>favoritos</b> 💗')}
+function add(id){
+ const x=P.find(p=>p.id===id),s=sel[id]||x.s[0];
+ const e=cart.find(c=>c.id===id&&c.s===s);
+ e?e.q++:cart.push({id,s,q:1});
+ updCart();toast(`<b>${x.n}</b> añadido a tu bolsa`);
+}
+function chg(i,d){cart[i].q+=d;if(cart[i].q<1)cart.splice(i,1);updCart()}
+function total(){return cart.reduce((a,c)=>{const x=P.find(p=>p.id===c.id);return a+(x.o||x.p)*c.q},0)}
+function updCart(){
+ const n=cart.reduce((a,c)=>a+c.q,0),b=document.getElementById('badge');
+ b.textContent=n;b.classList.toggle('on',n>0);
+ const t=total(),free=60,left=Math.max(0,free-t);
+ document.getElementById('ship').innerHTML=(left>0?`Te faltan <b>${eur(left)}</b> para el envío gratis`:'🎉 ¡Tienes <b>envío gratis</b>!')+`<div class="bar"><i style="width:${Math.min(100,t/free*100)}%"></i></div>`;
+ document.getElementById('items').innerHTML=cart.length?cart.map((c,i)=>{const x=P.find(p=>p.id===c.id);return`
+  <div class="it"><div class="mini">${ico(x.i,x.bg)}</div>
+   <div><h5>${x.n}</h5><small>Talla: ${c.s}</small>
+    <div class="qty"><button onclick="chg(${i},-1)">−</button>${c.q}<button onclick="chg(${i},1)">+</button></div>
+    <button class="rm" onclick="chg(${i},-${c.q})">Eliminar</button></div>
+   <strong>${eur((x.o||x.p)*c.q)}</strong></div>`}).join(''):'<div class="empty"><span class="s">vacía</span>Tu bolsa está esperando algo bonito</div>';
+ const ship=t>=free||!t?0:4.95;
+ document.getElementById('dfoot').innerHTML=cart.length?`
+  <div class="tot"><span>Subtotal</span><span>${eur(t)}</span></div>
+  <div class="tot"><span>Envío</span><span>${ship?eur(ship):'Gratis'}</span></div>
+  <div class="tot big"><span>Total</span><span>${eur(t+ship)}</span></div>
+  <button class="btn btn-dark" onclick="checkout()">Tramitar pedido</button>`:'<a href="#tienda" class="btn btn-dark" onclick="closeAll()">Descubrir la tienda</a>';
+}
+function openCart(){updCart();drawer.classList.add('on');overlay.classList.add('on')}
+function closeAll(){drawer.classList.remove('on');overlay.classList.remove('on');modal.classList.remove('on')}
+function checkout(){
+ const t=total(),ship=t>=60?0:4.95;
+ document.getElementById('mtext').innerHTML=`Total de tu pedido: <b>${eur(t+ship)}</b>.<br>Elige cómo quieres pagar y lo preparamos con mucho cariño para enviártelo.`;
+ drawer.classList.remove('on');modal.classList.add('on');
+}
+function finish(){cart=[];updCart();closeAll();toast('¡Pedido realizado! <b>Gracias</b> por confiar en Morea 💗')}
+function sendBasket(e){e.preventDefault();toast(`¡Gracias, <b>${bName.value}</b>! Te escribimos para preparar tu cesta`);e.target.reset()}
+function goFilter(f){filter=f;document.querySelectorAll('.chip').forEach(c=>c.classList.toggle('on',c.dataset.f===f));render();document.getElementById('tienda').scrollIntoView({behavior:'smooth'})}
+function toggleMenu(o){mnav.classList.toggle('on',o)}
+let tt;function toast(h){const t=document.getElementById('toast');t.innerHTML=h;t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),2600)}
+
+document.getElementById('filters').addEventListener('click',e=>{if(e.target.dataset.f){filter=e.target.dataset.f;document.querySelectorAll('.chip').forEach(c=>c.classList.toggle('on',c===e.target));render()}});
+
+// Marquesina
+const msg=['<span>Envíos a <b>toda España</b></span>','<span>Black Friday · <b>hasta -70%</b></span>','<span>Cestas personalizadas <b>bajo encargo</b></span>','<span>Envío <b>gratis</b> desde 60 €</span>','<span>Muy pronto · <b>tienda física</b></span>'];
+document.getElementById('mq').innerHTML=msg.concat(msg,msg,msg).join('');
+
+// Cuenta atrás Black Friday (hasta el domingo a las 23:59)
+function tick(){
+ const now=new Date(),end=new Date(now);end.setDate(now.getDate()+((7-now.getDay())%7));end.setHours(23,59,59,0);
+ let d=Math.max(0,end-now)/1000;const D=Math.floor(d/86400),H=Math.floor(d%86400/3600),M=Math.floor(d%3600/60),S=Math.floor(d%60);
+ document.getElementById('count').innerHTML=[[D,'días'],[H,'horas'],[M,'min'],[S,'seg']].map(([v,l])=>`<div><b>${String(v).padStart(2,'0')}</b><small>${l}</small></div>`).join('');
+}
+tick();setInterval(tick,1000);
+
+// Instagram
+document.getElementById('ig').innerHTML=['vestido','bolso','blazer','tacon','cesta','jersey'].map((k,i)=>`<a class="ig" href="https://www.instagram.com/moreaboutique_/" target="_blank" rel="noopener">${ico(k,[1,4,0,5,2,3][i])}</a>`).join('');
+
+// Animaciones al hacer scroll
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+render();updCart();
+</script>
+</body>
+</html>
